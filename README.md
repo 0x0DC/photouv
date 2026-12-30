@@ -1,6 +1,6 @@
 # PhotoUV
 
-[**Open PhotoUV**](https://0x0dc.github.io/photouv/) · [Download 0.1.0](https://github.com/0x0DC/photouv/releases/tag/v0.1.0) · [Source code](https://github.com/0x0DC/photouv) · [Project page](https://orbitadc.it/progetti/photouv/) · [UV Suite](https://orbitadc.it/progetti/uv-suite/)
+[**Open PhotoUV**](https://0x0dc.github.io/photouv/) · [Download 0.1.0](https://github.com/0x0DC/photouv/releases/tag/v0.1.0) · [Source code](https://github.com/0x0DC/photouv) · [Project overview on Orbita DC](https://orbitadc.it/progetti/uv-suite/#photouv)
 
 **Check what travels with a JPEG before you share it.** PhotoUV is a small, read-only EXIF inspector for the browser. It works in Italian and English. You can compare two photos without uploading either one.
 
