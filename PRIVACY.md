@@ -13,6 +13,8 @@ PhotoUV reads the JPEG files you explicitly choose or drop on the page. It does 
 
 When you load a hosted version, its host can receive ordinary web requests for the application, including an IP address. The browser can cache application assets. Opening the self-contained `PhotoUV.html` locally avoids fetching the application from a website. The production version embeds the demonstration files and uses no third-party fonts, scripts or CDNs.
 
+Opening the UV Suite menu works offline. Choosing another tool follows a fixed link to GitHub Pages in a new tab. Your browser contacts the destination host without sending a referrer, your input or your results.
+
 A browser extension, a cloud-backed file picker, the operating system or a hosting provider can have its own behavior outside PhotoUV. A file picker may hand the browser a converted copy. Results apply only to the bytes the browser received.
 
 ## Interpreting a result

@@ -14,7 +14,7 @@ button{color:inherit;font:inherit;cursor:pointer;background:transparent;display:
   transition:background .15s,color .15s,border-color .15s}
 button:hover:enabled{background:var(--hover);color:var(--text)}
 button:disabled{opacity:.55;cursor:default}
-button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+button:focus-visible,.suite a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 svg{display:block;flex-shrink:0}
 ::selection{background:#ffdf80;color:#181616}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -127,6 +127,8 @@ dialog h3{margin:18px 0 4px;font-size:1rem}
 .suite li{gap:13px;padding:12px}
 .suite li+li{border-bottom:1px solid var(--line)}
 .suite li:last-child{border-bottom:0}
+.suite a{color:var(--accent);text-underline-offset:3px;display:inline-block;min-height:24px}
+.suite a:hover{text-decoration-thickness:2px}
 .suite strong{display:block;color:var(--text);font-size:1rem}
 .suite small{font-size:.72rem;color:var(--accent);margin-left:10px}
 .suite .PhotoUV{border:1px solid #655636;border-radius:13px;background:#ffda6310}

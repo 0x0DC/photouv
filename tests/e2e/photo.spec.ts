@@ -118,7 +118,16 @@ test('dialogs, language and keyboard focus', async ({page})=>{
     await page.locator('#'+id).focus()
     await page.keyboard.press('Enter')
     await expect(page.getByRole('dialog')).toBeVisible()
-    if (id==='suite') await expect(page.locator('.suite li')).toHaveCount(5)
+    if (id==='suite') {
+      await expect(page.locator('.suite li')).toHaveCount(5)
+      const links = page.locator('dialog a')
+      await expect(links).toHaveCount(4)
+      for (const slug of ['textuv-inspector', 'tabuv', 'linkuv', 'fileuv']) {
+        const link = page.locator(`dialog a[href="https://0x0dc.github.io/${slug}/"]`)
+        await expect(link).toHaveAttribute('target', '_blank')
+        await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+      }
+    }
     await page.keyboard.press('Escape')
     await expect(page.locator('#'+id)).toBeFocused()
   }

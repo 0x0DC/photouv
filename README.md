@@ -1,5 +1,7 @@
 # PhotoUV
 
+[**Open PhotoUV**](https://0x0dc.github.io/photouv/) · [Download 0.1.0](https://github.com/0x0DC/photouv/releases/tag/v0.1.0) · [Source code](https://github.com/0x0DC/photouv) · [Project page](https://orbitadc.it/progetti/photouv/) · [UV Suite](https://orbitadc.it/progetti/uv-suite/)
+
 **Check what travels with a JPEG before you share it.** PhotoUV is a small, read-only EXIF inspector for the browser. It works in Italian and English. You can compare two photos without uploading either one.
 
 Part of **UV Suite by Orbita DC** alongside TextUV, TabUV, LinkUV and FileUV. Each tool works independently.
@@ -80,4 +82,4 @@ Released under the [MIT license](LICENSE).
 
 [TextUV](https://github.com/0x0DC/textuv-inspector) · [TabUV](https://github.com/0x0DC/tabuv) · [LinkUV](https://github.com/0x0DC/linkuv) · [FileUV](https://github.com/0x0DC/fileuv) · [PhotoUV](https://github.com/0x0DC/photouv)
 
-The tools work independently. Some repositories require access during preview.
+The tools work independently. The UV Suite menu opens the other apps in new tabs without passing your input or results.

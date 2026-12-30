@@ -75,6 +75,12 @@ export function main(slots:Slot[], t:Tr, filtered:boolean) {
   </main>`
 }
 
+function suiteLink(name: string) {
+  if (name === 'PhotoUV') return name
+  const slug = name === 'TextUV' ? 'textuv-inspector' : name.toLowerCase()
+  return `<a href="https://0x0dc.github.io/${slug}/" target="_blank" rel="noopener noreferrer">${name} <span aria-hidden="true">↗</span></a>`
+}
+
 function suiteDirectory(t:Tr) {
   const apps:[string,SymbolName,string][] = [
     ['PhotoUV','photo',t('Mostra i metadati delle fotografie.','View photo metadata.')],
@@ -83,9 +89,9 @@ function suiteDirectory(t:Tr) {
     ['LinkUV','link',t('Analizza gli indirizzi web.','Analyze web addresses.')],
     ['FileUV','file',t('Mostra le informazioni nascoste nei file.','Reveal hidden information in files.')]
   ]
-  return `<p>${t('Strumenti indipendenti, gratuiti e open source. Le foto che apri qui restano in PhotoUV.','Free, independent, open-source tools. Photos you open here stay in PhotoUV.')}</p>
+  return `<p>${t('Strumenti indipendenti, gratuiti e open source. Le foto che apri qui restano in PhotoUV. Gli altri strumenti si aprono online in una nuova scheda.','Free, independent, open-source tools. Photos you open here stay in PhotoUV. Other tools open online in a new tab.')}</p>
     <ul class="suite">${apps.map(([app,key,desc],i)=>`<li class="${app}"><span class="symbol">${icon(key,22)}</span>
-      <div><strong>${app}${i?'':`<small>${t('In uso','In use')}</small>`}</strong>${desc}</div></li>`).join('')}</ul>`
+      <div><strong>${suiteLink(app)}${i?'':`<small>${t('In uso','In use')}</small>`}</strong>${desc}</div></li>`).join('')}</ul>`
 }
 
 export function modal(type:string,t:Tr) {
